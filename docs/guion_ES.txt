@@ -1,0 +1,147 @@
+## Español · Acto 1: ¿Es real o es suerte?
+Este acto ya lo grabaste. Va como referencia por si regrabas: si tu texto original es distinto, no importa, las marcas del video son proporcionales al largo de tu audio.
+### 1.1 · Dos agricultores · 35 s
+Un valle. Dos agricultores. Los dos cultivan caña de azúcar, a unos kilómetros de Cali.
+Cada uno mide veinte parcelas: cuánto fertilizante echó y cuántas toneladas de caña sacó.
+El agricultor A hace sus cuentas y concluye: cada kilo de fertilizante suma tres toneladas por hectárea.
+El agricultor B hace las suyas, en el mismo valle, y dice: casi no hace nada.
+¿Cómo pueden dos personas honestas, con datos reales, llegar a conclusiones tan distintas?
+Quizá… todo sea una ilusión.
+### 1.2 · La pregunta · 30 s
+La respuesta es incómoda: nunca vemos la finca completa.
+Cada agricultor vio un pedacito.
+La finca real tiene miles de parcelas, y en algún lugar de ella existe un efecto verdadero: un único número exacto.
+Pero nosotros solo tenemos muestras. Pedazos. Y los pedazos fluctúan: dos pedazos de la misma finca pueden contarte historias distintas.
+Así que, cuando ves una pendiente en tu muestra, la pregunta es esta: ¿es real… o la inventó la suerte?
+### 1.3 · Jugar a ser Dios · 55 s
+Hagamos trampa. Juguemos a ser Dios.
+Creamos una finca donde el fertilizante no sirve para nada: su efecto verdadero es exactamente cero.
+Ahora tomemos una muestra de veinte parcelas.
+Mira: la pendiente sale positiva. Otra muestra: negativa. Otra: casi cero. Otra: enorme.
+Por pura suerte. Solo suerte.
+Cien muestras… mil… diez mil.
+La mayoría se amontona en el centro, y cada vez menos hacia los lados.
+Esa campana es el mapa de la suerte: nos dice hasta dónde puede llegar una pendiente cuando en realidad no hay nada.
+### 1.4 · La perilla de n · 30 s
+Pero hay una perilla que lo cambia todo: cuántas parcelas medimos.
+Subamos a cincuenta: la campana se aprieta.
+A quinientas… casi un hilo.
+¿Ves lo que significa? Con pocos datos, una pendiente puede ser puro ruido.
+Con muchos datos, hasta una pendiente pequeña se nota.
+Los datos no te regalan la verdad. Te regalan menos incertidumbre.
+### 1.5 · La fórmula y el puente · 34 s
+Los economistas escribieron todo esto en una sola línea.
+La pendiente que ves es el efecto verdadero, más un poco de suerte con forma de campana; y el ancho de esa campana es el error estándar.
+Siempre que los errores del modelo se porten bien.
+Ahora vuelve a tu muestra.
+Tu pendiente fue de más 2.3 toneladas por hectárea, por cada kilo de fertilizante.
+¿Es una de esas que produce la suerte… o es real?
+## Español · Acto 2: ¿Qué tan raro es lo que vi?
+### 2.1 · Pasos de suerte (t) · 45 s
+Mi pendiente fue de más 2,3 toneladas por hectárea, por cada kilo. ¿La hizo la suerte? Veamos dónde cayó.
+Necesitamos una regla. Y la regla es el error estándar: el tamaño de un paso de suerte. Uno, dos, tres, cuatro pasos hacia cada lado.
+Ahora desliza tu pendiente y cuenta: ¿a cuántos pasos del cero está? Uno… dos… y un poco más.
+2,35 pasos. Ese número es el estadístico t.
+La t es la estimación dividida entre su error estándar: cuántos pasos de suerte hay hasta el cero.
+### 2.2 · El valor-p · 60 s
+Si en realidad no hubiera ningún efecto, ¿qué tan seguido la suerte llegaría tan lejos?
+Sombreemos las dos colas: tan lejos o más lejos que 2,35 pasos, hacia cualquiera de los dos lados. Esa zona es la parte rara de la campana.
+Pero también podemos contarlo. Imaginemos un mundo donde el fertilizante no hace nada, y tomemos diez mil muestras de veinte parcelas.
+En ese mundo, unas tres de cada cien llegan tan lejos como la tuya. Son estas, en rojo.
+Esa fracción es el valor-p: aproximadamente cero coma cero tres. La probabilidad de ver algo así si solo hubiera suerte.
+No es la probabilidad de que tu efecto sea real. Es qué tan rara sería tu muestra si solo mandara la suerte.
+### 2.3 · La regla del 5 % · 50 s
+¿Cuándo es suficientemente raro? Los científicos acordaron un límite: tolerar una falsa alarma de cada veinte. Es el cinco por ciento.
+Arrastra la marca: el veredicto cambia justo cuando cruza la línea amarilla. Es una decisión, no una ley de la naturaleza.
+Tu pendiente: dos coma treinta y cinco, más que dos coma diez. Se rechaza que sea solo suerte.
+Ojo: si el fertilizante nunca pudiera bajar el rendimiento, la prueba tiene una sola cola, y el valor-p se divide entre dos: cero coma cero quince.
+Pero solo vale si conocías el signo de antemano, antes de ver los datos. ¿Lo sabías? Sé honesto.
+### 2.4 · Grados de libertad · 25 s
+El error estándar también es una estimación: tiene incertidumbre. Eso se mide con los grados de libertad.
+Con cinco, las colas son pesadas y la valla sube a dos coma cincuenta y siete.
+Con tus dieciocho, veinte parcelas menos dos, la valla es dos coma diez.
+Con cien, casi igual a la normal.
+Muchos datos: la regla ya no tiembla.
+### 2.5 · Lo que el valor-p no dice · 20 s
+¿Qué no dice un valor-p de cero coma cero tres? No dice que haya noventa y siete por ciento de probabilidad de que el efecto sea real.
+Y un valor-p grande no prueba que no haya efecto.
+Lo que sí dice: qué tan raros son los datos si solo hubiera suerte.
+Siempre junto a la estimación y su intervalo.
+Silencio, no inocencia.
+## Español · Acto 3: ¿Entre qué valores puede estar la verdad?
+### 3.1 · Dos intervalos · 30 s
+En lugar de un solo número, un rango. El agricultor A dice: entre cero coma ocho y cinco coma cero toneladas por hectárea.
+El agricultor B dice: entre menos uno coma ocho y dos coma cuatro.
+Se traslapan. Eso significa que sus muestras no se contradicen: los dos pueden tener razón sobre la misma finca. Antes parecían pelear; con intervalos se ve que solo vieron pedazos distintos.
+### 3.2 · Cien fincas · 45 s
+Ahora cien fincas miden y dibujan su intervalo, cada una con su propia muestra de veinte parcelas. La línea verde es el efecto verdadero, que conocemos porque lo fabricamos.
+Unas noventa y cinco atrapan la línea verde. Unas cinco, en rojo, la fallan. Ninguna sabe si es de las que fallaron.
+El noventa y cinco por ciento describe el método, no un intervalo en particular. Es una propiedad de la receta: de cien intervalos hechos así, unos noventa y cinco aciertan.
+### 3.3 · Confianza y precisión · 20 s
+¿Qué tan seguro quieres estar? Con noventa por ciento, el ancho es más o menos uno coma siete.
+Con noventa y cinco: dos coma uno.
+Con noventa y nueve: dos coma ocho. Más seguridad cuesta precisión.
+La salida: medir más parcelas. Con doscientas, el intervalo se cierra otra vez: más o menos cero coma seis.
+### 3.4 · El cero y el intervalo · 15 s
+Marquemos el cero: significa sin efecto.
+Si el cero queda fuera del intervalo, la prueba del acto dos rechaza.
+Si queda adentro, no se rechaza: la suerte lo explica.
+La misma historia. El intervalo agrega el tamaño del efecto.
+## Español · Acto 4: ¿Y si hay varias variables a la vez?
+### 4.1 · Cápsula: β₁ = β₂ · 20 s
+Cápsula: una hipótesis sobre dos coeficientes. El rendimiento depende del nitrógeno y del fósforo.
+¿Un kilo de nitrógeno vale lo mismo que uno de fósforo? Es decir, beta uno igual a beta dos.
+Truco: definimos theta como beta uno menos beta dos, y despejamos beta uno.
+Sustituimos y reagrupamos: el modelo se reescribe con theta.
+Ahora la hipótesis es solo theta igual a cero: una sola prueba t.
+### 4.2 · Dos variables que van juntas · 35 s
+El riego y la lluvia suben y bajan casi al mismo tiempo en estas fincas: la correlación es de cero coma noventa y cuatro.
+Si se mueven juntas, el modelo no sabe a cuál acreditarle el efecto: el error de cada coeficiente crece.
+Resultado: la t del riego es uno coma cuarenta y uno, y la de la lluvia, cero coma noventa y siete. Ninguna pasa la valla de dos coma once.
+Entonces… ¿no importan? ¿Ninguna de las dos sirve para el rendimiento?
+### 4.3 · Rectángulo y elipse · 55 s
+Cada estimación es un punto en este plano: el efecto del riego contra el efecto de la lluvia.
+Mirar variable por variable es mirar el rectángulo: el intervalo de cada una por separado.
+Y el cero, riego igual a cero y lluvia igual a cero, cabe adentro. Por eso ninguna es significativa.
+Mirarlas juntas es mirar la elipse: la región donde cabe la verdad, considerando que las dos estimaciones se mueven a la vez.
+Y la elipse dice que el cero no es plausible: se rechaza que las dos sean cero.
+La inclinación de la elipse es justo eso: las dos estimaciones se mueven juntas.
+### 4.4 · Qué mide la F · 40 s
+El modelo completo deja errores pequeños: las rayitas rojas. La suma de cuadrados de los residuos, la SRC, es mil cuatrocientos diecisiete.
+Saquemos el grupo, riego y lluvia, del modelo: los errores crecen. La SRC sube a cinco mil ciento setenta y siete.
+El estadístico F compara cuánto empeoró el ajuste con el ruido que ya había. Aquí vale veintidós coma seis.
+La valla al cinco por ciento es tres coma cincuenta y nueve. La superamos: el grupo sí importa.
+### 4.5 · Qué herramienta usar · 20 s
+Cada herramienta tiene su caso. Un coeficiente: prueba t, la del acto dos.
+Un grupo de coeficientes: prueba F, la de este acto.
+Con una sola restricción, F es igual a t al cuadrado.
+Y frente a un grupo, nunca sumes las t a ojo.
+## Español · Acto 5: ¿Hasta dónde llega la estadística?
+### 5.1 · Significativo no es importante · 40 s
+Volvamos a girar la perilla de n. Con veinte parcelas, un efecto minúsculo, de cero coma doce toneladas por kilo, no es significativo.
+Con cinco mil, ya lo es. Con quinientas mil, es significativo con una seguridad enorme.
+Pero mira dónde cayó: casi pegado al cero, lejos de la zona que de verdad importaría.
+Un caso del libro: planes 401(k). La t es menos tres coma veinticinco, pero diez mil empleados más reducen la participación en solo uno coma tres puntos. Significativo no es lo mismo que importante.
+### 5.2 · Los supuestos · 40 s
+Aquí el fertilizante no hace nada. Pero las fincas con mejor suelo echan más fertilizante.
+La pendiente sale positiva, de cuatro, con una t de siete coma tres: altamente significativa.
+Falta algo: la calidad del suelo. Separemos suelos ricos y pobres.
+Dentro de cada suelo, la pendiente es casi cero. El efecto era del suelo.
+El valor-p responde solo si los supuestos se cumplen. Aquí se rompe el RLM punto cuatro: falta una variable.
+Y la varianza desigual, el RLM cinco, también lo engaña.
+### 5.3 · Buscar hasta encontrar · 30 s
+Probemos veinte variables que no tienen nada que ver con el rendimiento. Cada una es un foco: se enciende si sale significativa al cinco por ciento.
+Una por una… y algunos focos se encienden, solo por suerte.
+La probabilidad de que al menos uno se encienda es uno menos cero coma noventa y cinco a la veinte: sesenta y cuatro por ciento.
+La suerte del acto uno también fabrica descubrimientos. Prueba suficientes cosas y la suerte descubrirá algo.
+### 5.4 · Cinco preguntas · 20 s
+Cinco preguntas para leer cualquier regresión. Primera: ¿cuánto cambia? El coeficiente, con unidades.
+Segunda: ¿con qué precisión? Error estándar e intervalo.
+Tercera: ¿qué tan raro sería si fuera suerte? La t y el valor-p.
+Cuarta: ¿importa en la práctica? El tamaño, no solo la significancia.
+Quinta: ¿qué supuestos lo sostienen? Y qué falta.
+### 5.5 · Cierre · 30 s
+El agricultor A obtuvo más dos coma nueve; el agricultor B, más cero coma tres. Cada uno con su intervalo.
+Los dos tenían razón sobre su muestra. Ninguno, sobre la finca.
+Lo que ves en una muestra es una pista, no un veredicto.
+Y la próxima vez que veas una pendiente, pregúntate: ¿real… o suerte?

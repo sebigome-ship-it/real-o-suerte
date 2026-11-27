@@ -1,0 +1,6 @@
+# Versiones con las que se hizo el video (Windows 11, Python 3.12).
+# Para fijar EXACTAMENTE tu entorno, corre:  pip freeze | findstr /i "manim numpy scipy"
+# y reemplaza las tres líneas de abajo por esa salida.
+manim==0.22.1
+numpy>=1.26
+scipy>=1.11
